@@ -1,0 +1,3 @@
+What does CPU stand for? | Central Processing Unit
+Time complexity of binary search? | O(log n)
+What does ACID stand for? | Atomicity, Consistency, Isolation, Durability
